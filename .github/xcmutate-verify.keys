@@ -1,0 +1,6 @@
+Survived|Sources/Crypto/ASN1/Basic ASN1 Types/ASN1Integer.swift::extension ASN1IntegerRepresentable.init(asn1Encoded:withIdentifier:)::operand-removal::f22fc4e7f7d5e35e
+Killed|Sources/Crypto/ASN1/Basic ASN1 Types/ASN1BitString.swift::extension ASN1.ASN1BitString.init(asn1Encoded:withIdentifier:)::guard-removal::9f9c42ca25e0ed61
+Killed|Sources/Crypto/ASN1/Basic ASN1 Types/ASN1Integer.swift::extension ASN1IntegerRepresentable.init(asn1Encoded:withIdentifier:)::equality-flip::500ea05df91856fa
+Crash|Sources/Crypto/ASN1/Basic ASN1 Types/ASN1Identifier.swift::extension ASN1.ASN1Identifier.constructed::negation-removal::5f7fe228b0d29f39
+NotReached|Sources/Crypto/ASN1/Basic ASN1 Types/ASN1Identifier.swift::extension ASN1.ASN1Identifier.tagClass::return-value::cf575880f8c31572
+NotReached|Sources/Crypto/ASN1/Basic ASN1 Types/ASN1Null.swift::extension ASN1.ASN1Null.serialize(into:withIdentifier:)::side-effect-removal::5aa21286d9425eb5
